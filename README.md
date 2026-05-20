@@ -13,16 +13,17 @@ A premium, modern desktop typing tutor built in Python and Tkinter designed for 
 
 ## How to Run
 
-### Option 1: Standalone Executable (For Normal Users)
-Normal users can directly double-click and run the compiled Windows binary:
-1. Locate the standalone executable inside the `dist/` directory:
-   `dist/FreeTypingMaster.exe`
-2. Run it. No installation or Python setup is required. All settings and database records will be saved in the same directory as the executable.
+### Option 1: Standalone Executable (For Windows Users)
+For users who do not want to install Python, a pre-compiled Windows executable is available:
+1. Navigate to the [Releases](https://github.com/satyampatelProfile/FreeTypingMaster/releases) section of this GitHub repository.
+2. Download the latest `FreeTypingMaster.exe` file.
+3. Double-click the file to run it. No installation is required.
+   *(Note: The settings configuration and database records will be created and saved in the same directory where the executable is located.)*
 
 ### Option 2: Run from Source Code (For Developers)
-1. Install Python 3.10 or newer.
-2. Clone the repository and navigate to the project directory.
-3. Run:
+1. Install Python 3.10 or newer on your system.
+2. Clone this repository or download the ZIP source code.
+3. Run the application from the project root:
    ```bash
    python app.py
    ```
