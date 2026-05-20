@@ -1,0 +1,14 @@
+# Python pycache and build artifacts
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+
+# Local user configuration and SQLite database
+settings_config.json
+typing_history.db
+
+# System files
+.DS_Store
+Thumbs.db

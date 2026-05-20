@@ -1,0 +1,12 @@
+{
+  "props": {
+    "pageProps": {}
+  },
+  "page": "/pages-home3/exams",
+  "query": {},
+  "buildId": "_ciqx9rZZEuzw-J4YBWAc",
+  "nextExport": true,
+  "autoExport": true,
+  "isFallback": false,
+  "scriptLoader": []
+}
