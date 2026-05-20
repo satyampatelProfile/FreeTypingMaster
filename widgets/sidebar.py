@@ -44,7 +44,7 @@ class SidebarFrame(tk.Frame):
         
         self.title_label = tk.Label(
             self.header_frame, 
-            text="OPENSOURCE", 
+            text="FREE", 
             font=("Segoe UI", 16, "bold"), 
             fg="#00b4d8", 
             bg=self.bg_color
@@ -53,7 +53,7 @@ class SidebarFrame(tk.Frame):
         
         self.subtitle_label = tk.Label(
             self.header_frame, 
-            text="TYPING TUTOR", 
+            text="TYPING MASTER", 
             font=("Segoe UI", 9, "bold"), 
             fg="#64ffda", 
             bg=self.bg_color

@@ -37,7 +37,7 @@ def update_theme_globals():
 class TypingApp(tk.Tk):
     def __init__(self):
         super().__init__()
-        self.title("OpenSource Typing Tutor")
+        self.title("FreeTypingMaster")
         self.geometry("1200x800")
         self.minsize(1024, 700)
         try:
@@ -1086,7 +1086,7 @@ class TypingApp(tk.Tk):
         header_frame.pack(fill="x", pady=(35, 15))
         
         tk.Label(header_frame, text="⌨️", font=("Segoe UI", 44), bg=BG_MAIN, fg=ACCENT_BLUE).pack()
-        tk.Label(header_frame, text="OpenSource Typing Tutor", font=("Segoe UI", 24, "bold"), fg=ACCENT_BLUE, bg=BG_MAIN).pack(pady=2)
+        tk.Label(header_frame, text="FreeTypingMaster", font=("Segoe UI", 24, "bold"), fg=ACCENT_BLUE, bg=BG_MAIN).pack(pady=2)
         tk.Label(header_frame, text="Prepare for exams, practice layouts, and track progress locally.", font=("Segoe UI", 10), fg="#64748b", bg=BG_MAIN).pack()
         
         # Cards container for side-by-side choices

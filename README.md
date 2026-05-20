@@ -1,4 +1,4 @@
-# OpenSource Typing Tutor ⌨️
+# FreeTypingMaster ⌨️
 
 A premium, modern desktop typing tutor built in Python and Tkinter designed for Hindi & English typing practice, government exam preparation (e.g., UPSSSC, SSC), and local multi-user profile tracking. It is 100% offline-first, requiring no internet connectivity—making it ideal for school labs and remote systems.
 
@@ -16,7 +16,7 @@ A premium, modern desktop typing tutor built in Python and Tkinter designed for 
 ### Option 1: Standalone Executable (For Normal Users)
 Normal users can directly double-click and run the compiled Windows binary:
 1. Locate the standalone executable inside the `dist/` directory:
-   `dist/OpenSourceTypingTutor.exe`
+   `dist/FreeTypingMaster.exe`
 2. Run it. No installation or Python setup is required. All settings and database records will be saved in the same directory as the executable.
 
 ### Option 2: Run from Source Code (For Developers)
